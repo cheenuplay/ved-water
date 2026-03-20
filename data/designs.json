@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Luxury Minimal",
+    "tagline": "Elegance in Every Sip"
+  },
+  {
+    "id": 2,
+    "name": "Royal Blue",
+    "tagline": "Refined Hydration"
+  },
+  {
+    "id": 3,
+    "name": "Event Gold",
+    "tagline": "Crafted for Occasions"
+  },
+  {
+    "id": 4,
+    "name": "Black Edition",
+    "tagline": "Bold. Premium. Different."
+  }
+]
